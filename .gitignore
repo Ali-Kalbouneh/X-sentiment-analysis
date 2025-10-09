@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv*/
+.ipynb_checkpoints/
+*_tweets_*.csv
+*_daily_*.csv
+*_plot.png
+cookies.json
+.DS_Store
+.vscode/

@@ -1,0 +1,6 @@
+twikit
+vaderSentiment
+pandas
+numpy
+matplotlib
+yfinance
